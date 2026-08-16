@@ -2,16 +2,20 @@
 
 React와 Spring Boot를 활용한 Full-Stack 직원 관리 웹 애플리케이션
 
-## 📌 Project Overview
+### 📂 GitHub Repository
 
-React와 Spring Boot를 활용하여 구현한 **Employee Management System**임.
+- 🖥️ **Frontend**: [GitHub Repository](https://github.com/chunhj/sb-employee-management-frontend.git)
+- ⚙️ **Backend**: [GitHub Repository](https://github.com/chunhj/sb-employee-management.git)
+
+## Project Overview
+
+React와 Spring Boot를 활용하여 구현한 **Employee Management System**
 
 생성, 조회, 수정, 삭제할 수 있는 CRUD 기능을 중심으로 구현했으며
 React Frontend와 Spring Boot REST API Backend를 연동하여 PostgreSQL 데이터베이스의 직원 정보를 관리함.
 
 ## 🎯 Project Goal
 
-이 프로젝트의 목표는 CRUD 기능을 포함한
 
 ```text
 React
@@ -25,9 +29,9 @@ Spring Data JPA
 PostgreSQL
 ```
 
-로 이어지는 **Full-Stack Web Application의 전체적인 구조와 데이터 흐름을 이해하고 직접 구현하는 것**임.
-
-이를 통해 Frontend와 Backend가 어떻게 REST API를 통해 통신하고 Backend에서 데이터를 처리하여 Database에 저장하고 조회하는지 전체적인 개발 흐름을 경험하는 것을 목표로 완성함.
+이 프로젝트의 목표는 CRUD 기능을 포함하여 위와 같은 
+React Frontend와 Spring Boot Backend 간 REST API 통신부터 Database CRUD까지
+<br>Full-Stack Application의 전체적인 구조와 데이터 흐름을 이해하고 직접 구현하는 것이다.
 
 ---
 
@@ -64,7 +68,7 @@ PostgreSQL
 
 ---
 
-## ✨ Features
+## Features
 
 ### Employee Management
 
@@ -241,7 +245,7 @@ Content-Type: application/json
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone Repository
 
@@ -344,7 +348,7 @@ Full-Stack Web Application Flow
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * [ ] Spring Security를 이용한 로그인 및 인증
 * [ ] JWT 기반 인증 및 인가
