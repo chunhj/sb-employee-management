@@ -128,35 +128,6 @@ React Frontend와 Spring Boot Backend 간 REST API 통신부터 Database CRUD까
 └─────────────────────────┘
 ```
 
-### Application Flow
-
-```text
-User
- │
- ▼
-React UI
- │
- │ HTTP Request
- ▼
-Spring Boot REST API
- │
- ▼
-Controller
- │
- ▼
-Service
- │
- ▼
-Repository
- │
- ▼
-PostgreSQL
- │
- │ Response
- ▼
-React UI
-```
-
 ---
 
 ## 📂 Project Structure
