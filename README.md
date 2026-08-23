@@ -12,7 +12,7 @@ React와 Spring Boot를 활용한 Full-Stack 직원 관리 웹 애플리케이�
 React와 Spring Boot를 활용하여 구현한 **Employee Management System**
 
 생성, 조회, 수정, 삭제할 수 있는 CRUD 기능을 중심으로 구현했으며
-React Frontend와 Spring Boot REST API Backend를 연동하여 PostgreSQL 데이터베이스의 직원 정보를 관리함.
+React Frontend와 Spring Boot REST API Backend를 연동하여 PostgreSQL 데이터베이스의 직원 정보를 관리한다.
 
 ## 🎯 Project Goal
 
@@ -227,7 +227,7 @@ cd employee-management
 
 ### 2. PostgreSQL 설정
 
-PostgreSQL에서 데이터베이스를 생성한 후 Spring Boot의 설정 파일에 데이터베이스 정보를 입력
+PostgreSQL에서 데이터베이스를 생성한 후 Spring Boot의 설정 파일에 데이터베이스 정보 입력
 
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/employee_db
@@ -235,7 +235,7 @@ spring.datasource.username=YOUR_USERNAME
 spring.datasource.password=YOUR_PASSWORD
 ```
 
-> 실제 데이터베이스 비밀번호와 같은 민감한 정보는 GitHub에 업로드 X
+> 실제 데이터베이스 비밀번호와 같은 민감한 정보는 GitHub에 업로드하지 않을 것.
 
 ### 3. Run Backend
 
@@ -309,13 +309,10 @@ Full-Stack Web Application Flow
 * Spring Data JPA를 활용한 데이터베이스 접근
 * Controller → Service → Repository 계층 구조 이해
 * Entity와 DTO를 활용한 데이터 관리
-* React Component 기반 UI 개발
 * React Router를 이용한 SPA 페이지 구성
 * Axios를 활용한 HTTP 통신
 * React와 Spring Boot REST API 연동
-* PostgreSQL 데이터베이스 연동
 * Frontend와 Backend 간 데이터 흐름 이해
-* CRUD 기능의 전체적인 구현 과정
 
 ---
 
